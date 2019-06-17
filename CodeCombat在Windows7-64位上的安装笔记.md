@@ -1,3 +1,4 @@
+国内有人写了一个win版的安装：https://zhuanlan.zhihu.com/p/27299453
 
 转载自官方wiki，以便查看：https://github.com/codecombat/codecombat/wiki/CodeCombat%E5%9C%A8Windows7-64%E4%BD%8D%E4%B8%8A%E7%9A%84%E5%AE%89%E8%A3%85%E7%AC%94%E8%AE%B0
 # CodeCombat Windows 安装笔记
